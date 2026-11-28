@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.nordadeck.com/</loc></url>
-  <url><loc>https://www.nordadeck.com/pe-eva.html</loc></url>
-  <url><loc>https://www.nordadeck.com/resina.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.nordadeck.com/</loc><lastmod>2026-11-28</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.nordadeck.com/pe-eva.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/resina.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/teca-sintetica-barco.html</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="es" href="https://www.nordadeck.com/teca-sintetica-barco.html"/><xhtml:link rel="alternate" hreflang="it" href="https://www.nordadeck.com/it/teak-sintetico-barca.html"/></url>
+  <url><loc>https://www.nordadeck.com/it/teak-sintetico-barca.html</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="es" href="https://www.nordadeck.com/teca-sintetica-barco.html"/><xhtml:link rel="alternate" hreflang="it" href="https://www.nordadeck.com/it/teak-sintetico-barca.html"/></url>
+  <url><loc>https://www.nordadeck.com/blog/cambiar-teca-barco.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
 </urlset>
