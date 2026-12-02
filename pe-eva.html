@@ -1,6 +1,25 @@
 <!DOCTYPE html><html lang="es"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18600377159"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-18600377159');
+gtag('config', 'GTM-T4CB99HM');
+document.addEventListener('click', function (event) {
+  var node = event.target;
+  var link = node && node.closest ? node.closest('a[href*="wa.me"], a[href*="whatsapp.com"]') : null;
+  if (!link) return;
+  gtag('event', 'conversion', {
+    send_to: 'AW-18600377159/mgfGCMWyxMMdEMf2rKVF',
+    transport_type: 'beacon'
+  });
+});
+</script>
+
 
 <!-- ── SEO ─────────────────────────────────────────────────── -->
 <title>Nordadeck × 4Deck | Teca sintética PE/EVA en Barcelona y España</title>
@@ -1523,6 +1542,11 @@ function submitForm(e) {
   })
     .then(res => {
       if (!res.ok) throw new Error('Network error');
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'conversion', { send_to: 'AW-18600377159/JVWMCMKyxMMdEMf2rKVF' });
+        }
+      } catch (err) { /* a tracking failure must not hide a delivered lead */ }
       label.textContent = window.deckTranslate('Solicitud enviada');
       arrow.textContent = '✓';
       btn.style.background = 'var(--gold)';
