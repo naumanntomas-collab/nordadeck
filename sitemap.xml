@@ -1,9 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://www.nordadeck.com/</loc><lastmod>2026-11-28</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.nordadeck.com/pe-eva.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.nordadeck.com/resina.html</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.nordadeck.com/teca-sintetica-barco.html</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="es" href="https://www.nordadeck.com/teca-sintetica-barco.html"/><xhtml:link rel="alternate" hreflang="it" href="https://www.nordadeck.com/it/teak-sintetico-barca.html"/></url>
-  <url><loc>https://www.nordadeck.com/it/teak-sintetico-barca.html</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="es" href="https://www.nordadeck.com/teca-sintetica-barco.html"/><xhtml:link rel="alternate" hreflang="it" href="https://www.nordadeck.com/it/teak-sintetico-barca.html"/></url>
-  <url><loc>https://www.nordadeck.com/blog/cambiar-teca-barco.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.nordadeck.com/pe-eva</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/resina</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/teca-sintetica-barco</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="es" href="https://www.nordadeck.com/teca-sintetica-barco"/><xhtml:link rel="alternate" hreflang="it" href="https://www.nordadeck.com/it/teak-sintetico-barca"/></url>
+  <url><loc>https://www.nordadeck.com/it/teak-sintetico-barca</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="es" href="https://www.nordadeck.com/teca-sintetica-barco"/><xhtml:link rel="alternate" hreflang="it" href="https://www.nordadeck.com/it/teak-sintetico-barca"/></url>
+  <url><loc>https://www.nordadeck.com/blog</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/proyectos</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/cambiar-teca-barco</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/cubiertas-sinteticas-para-barcos</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/durabilidad-de-la-teca-sintetica</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/instalacion-de-teca-sintetica</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/mantenimiento-de-cubiertas-sinteticas</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/retirada-de-teca-natural</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/suelo-eva-para-barcos</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/suelos-de-resina-para-barcos</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/teca-sintetica-para-barcos</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/teca-sintetica-precio-m2</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/blog/teca-sintetica-vs-teca-natural-eva-resina</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.nordadeck.com/proyectos/astondoa-52</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.nordadeck.com/proyectos/bali-44</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.nordadeck.com/proyectos/beneteau-oceanis-45</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.nordadeck.com/proyectos/cranchi-csl27</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.nordadeck.com/proyectos/pershing-55</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.nordadeck.com/proyectos/prestige-m48</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.nordadeck.com/proyectos/quicksilver-525-commander</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.nordadeck.com/proyectos/wauquiez-centurion-45s</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.nordadeck.com/teca-sintetica-alicante</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/teca-sintetica-barcelona</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/teca-sintetica-ibiza</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/teca-sintetica-malaga</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/teca-sintetica-mallorca</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.nordadeck.com/teca-sintetica-valencia</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
 </urlset>
