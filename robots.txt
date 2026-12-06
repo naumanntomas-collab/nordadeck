@@ -7,5 +7,7 @@ Allow: /favicon-192.png
 Allow: /apple-touch-icon.png
 Allow: /site.webmanifest
 Allow: /
+Disallow: /blog/_plantilla
+Disallow: /blog/_plantilla.html
 
 Sitemap: https://www.nordadeck.com/sitemap.xml
