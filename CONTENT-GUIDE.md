@@ -41,10 +41,10 @@ Un artículo de zona (Barcelona, Mallorca, etc.) vive en la raíz, por ejemplo `
 Son estrictas. Si un dato no está ya en la web, no se escribe.
 
 - El nombre es «Nordadeck × 4Deck».
-- El área de servicio es Barcelona y toda España, e Italia. La oficina es Rambla de Guipúscoa 185, oficinas planta 1, Barcelona. Somos distribuidor e instalador oficial de 4Deck en Barcelona.
+- El servicio es «Barcelona y toda España, con oficinas en toda España», y también Italia. La sede está en Rambla de Guipúscoa 185, oficinas planta 1, Barcelona. Barcelona es la sede, nunca el límite. No escribas que solo trabajamos en Barcelona, que no hay oficina en otra ciudad, ni que el equipo «sale de Barcelona» como si el resto de España quedara fuera.
 - Cifras permitidas, porque ya están en la web: más de 1500 instalaciones; más de 13 000 m²; más de 8 años; 2 años de garantía de Nordadeck; nota 5,0 en Google; presupuesto en menos de 24 horas. En producto, solo lo que dicen las fichas: PE/EVA de 6 mm, 16 colores, corte ±1 mm, vida orientativa 5–8 años según 4Deck, hasta un 40 % menos de calor que la teca natural, instalación 1–2 días; resina RX en 2–4 días, reparable, coste inicial mayor; fabricación 5–7 días hábiles; garantía limitada 4Deck de 36 meses en PE/EVA, con enlace a su política.
 - No inventes precios, clientes, puertos, certificaciones ni estadísticas. En un artículo de precio por m² explica qué lo mueve (metros, forma y recorte, retirada de teca, logística, color) y pide el presupuesto. Se puede decir que agrupar cubiertas del mismo color y trabajos en el mismo puerto permite ajustar el precio.
-- En Mallorca, Ibiza, Alicante, Valencia o Málaga no digas que hay oficina. El equipo sale de Barcelona. Una instalación local solo se enseña si una foto, un pie o un texto del repositorio nombra el puerto, la ciudad o el barco. Si no hay nada, dilo y pide presupuesto.
+- Una instalación concreta solo se enseña si una foto, un pie o un texto del repositorio nombra el puerto, la ciudad o el barco. Si no hay foto, dilo y pide presupuesto. La falta de foto no significa que no trabajemos en esa ciudad: el servicio sigue siendo Barcelona y toda España, con oficinas en toda España, e Italia.
 - Una ficha de proyecto solo existe si la marca y el modelo se leen en la web. No adivines el modelo de una foto.
 - Escribe para un armador, en español de España, sin repetir la palabra clave en cada frase.
 
