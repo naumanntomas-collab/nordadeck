@@ -40,6 +40,13 @@ document.addEventListener('click', function (event) {
 <meta name="theme-color" content="#050C18">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/landing.css">
+<style>
+body:has(.blog-latest) article.lp-art{display:flex;flex-direction:column}
+body:has(.blog-latest) .blog-latest{order:1;margin-top:12px}
+body:has(.blog-latest) .blog-index:not(.blog-latest){order:2}
+body:has(.blog-latest) article.lp-art>h2,
+body:has(.blog-latest) article.lp-art>p:not(:first-of-type){order:3}
+</style>
 </head>
 <body>
 <nav id="navbar"><a href="/" class="nav-logo" aria-label="Nordadeck × 4Deck"><img class="nav-brand-image" src="/img/logo.png" alt="Nordadeck × 4Deck" width="190" height="35" decoding="async"></a><ul class="nav-center"><li><a href="/">Inicio</a></li><li><a href="/pe-eva">PE/EVA</a></li><li><a href="/resina">Resina</a></li><li><a href="/blog">Blog</a></li></ul><div class="nav-right"><a href="/blog" class="nav-blog">Blog</a><a href="/#contacto" class="nav-cta">Presupuesto</a></div></nav>
@@ -57,6 +64,7 @@ document.addEventListener('click', function (event) {
 <h2 class="section-title">Dónde instalamos</h2>
 <p>Cada costa tiene su página. Solo se enseña una obra local si el archivo la nombra. Barcelona, Mallorca y Alicante están también en la lista de arriba, para no duplicar el texto en otra URL.</p>
 <p class="zone-links"><a href="/teca-sintetica-barcelona">Barcelona</a> <a href="/teca-sintetica-mallorca">Mallorca</a> <a href="/teca-sintetica-ibiza">Ibiza</a> <a href="/teca-sintetica-alicante">Alicante</a> <a href="/teca-sintetica-valencia">Valencia</a> <a href="/teca-sintetica-malaga">Málaga</a></p>
+<div class="blog-index blog-latest"><a class="blog-card" href="/blog/teca-sintetica-para-yate"><img src="/fotos/astondoa-deck-pe-eva-b1284de0.jpg" alt="Cubierta de un Astondoa con deck PE/EVA" width="640" height="480" loading="lazy" decoding="async"><div><time>14 dic 2026</time><h2>Teca sintética para yate a motor</h2><p>Bañera, plataforma y fly: PE/EVA o resina, con los yates que la web sí nombra.</p></div></a></div>
 <p><a class="lp-a" href="/proyectos">Ver las fichas de proyecto</a> · <a class="lp-a" href="/teca-sintetica-barco">Guía de teca sintética</a> · <a class="lp-a" href="/#contacto">Pedir presupuesto</a></p>
 
 </article></main>
